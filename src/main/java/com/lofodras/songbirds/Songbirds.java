@@ -1,7 +1,10 @@
 package com.lofodras.songbirds;
 
 import com.lofodras.songbirds.entity.ModEntities;
+import com.lofodras.songbirds.entity.ModEntitySpawns;
+import com.lofodras.songbirds.item.ModItemGroups;
 import com.lofodras.songbirds.item.ModItems;
+import com.lofodras.songbirds.sound.ModSounds;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -25,6 +28,11 @@ public class Songbirds /*? if fabric {*/ implements ModInitializer /*?}*/ {
     /*public Songbirds(IEventBus modEventBus) {
         LOGGER.info("Initializing Songbirds for NeoForge!");
         ModEntities.register(modEventBus);
+        ModItems.registerModItems(modEventBus);
+        ModItemGroups.register(modEventBus);
+        ModEntitySpawns.register(modEventBus);
+        ModSounds.registerSounds(modEventBus);
+
     }
     *//*?}*/
 
@@ -34,6 +42,9 @@ public class Songbirds /*? if fabric {*/ implements ModInitializer /*?}*/ {
         LOGGER.info("Initializing Songbirds for Fabric!");
         ModEntities.register();
         ModItems.registerModItems();
+        ModItemGroups.register();
+        ModEntitySpawns.addSpawns();
+        ModSounds.registerSounds();
     }
     /*?}*/
 }

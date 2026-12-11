@@ -4,5 +4,12 @@
   "entity.songbirds.sparrow": "Sparrow",
   "item.songbirds.kingfisher_spawn_egg": "Kingfisher Spawn Egg",
   "item.songbirds.robin_spawn_egg": "Robin Spawn Egg",
-  "item.songbirds.sparrow_spawn_egg": "Sparrow Spawn Egg"
+  "item.songbirds.sparrow_spawn_egg": "Sparrow Spawn Egg",
+  "subtitles.songbirds.entity.kingfisher.ambient": "Kingfisher chirps",
+  "subtitles.songbirds.entity.robin.ambient": "Robin chirps",
+  "subtitles.songbirds.entity.sparrow.ambient": "Sparrow chirps",
+  "item.songbirds.kingfisher_feather": "Kingfisher Feather",
+  "item.songbirds.robin_feather": "Robin Feather",
+  "item.songbirds.sparrow_feather": "Sparrow Feather",
+  "itemGroup.songbirds.songbirds_tab": "Songbirds"
 }

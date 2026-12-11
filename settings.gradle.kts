@@ -35,7 +35,7 @@ stonecutter {
         mc("26.2", "fabric", "neoforge")
         mc("26.3", "fabric", "neoforge")
 
-        vcsVersion = "26.3-fabric"
+        vcsVersion = "1.21.1-fabric"
     }
     create(rootProject)
 }

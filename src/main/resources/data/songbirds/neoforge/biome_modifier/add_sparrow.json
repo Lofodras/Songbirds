@@ -1,0 +1,18 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": {
+    "type": "neoforge:or",
+    "values": [
+      "minecraft:plains",
+      "minecraft:sunflower_plains",
+      "minecraft:meadow",
+      "#minecraft:is_savanna"
+    ]
+  },
+  "spawners": {
+    "type": "songbirds:sparrow",
+    "weight": 11,
+    "minCount": 2,
+    "maxCount": 10
+  }
+}

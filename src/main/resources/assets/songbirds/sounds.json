@@ -1,0 +1,20 @@
+{
+  "entity.kingfisher.ambient": {
+    "subtitle": "subtitles.songbirds.entity.kingfisher.ambient",
+    "sounds": [
+      "songbirds:entity/kingfisher/ambient1"
+    ]
+  },
+  "entity.robin.ambient": {
+    "subtitle": "subtitles.songbirds.entity.robin.ambient",
+    "sounds": [
+      "songbirds:entity/robin/ambient1"
+    ]
+  },
+  "entity.sparrow.ambient": {
+    "subtitle": "subtitles.songbirds.entity.sparrow.ambient",
+    "sounds": [
+      "songbirds:entity/sparrow/ambient1"
+    ]
+  }
+}

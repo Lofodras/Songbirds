@@ -1,0 +1,16 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": {
+    "type": "neoforge:or",
+    "values": [
+      "#minecraft:is_river",
+      "#minecraft:is_swamp"
+    ]
+  },
+  "spawners": {
+    "type": "songbirds:kingfisher",
+    "weight": 5,
+    "minCount": 1,
+    "maxCount": 2
+  }
+}
